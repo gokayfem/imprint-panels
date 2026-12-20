@@ -1,0 +1,45 @@
+[
+  {
+    "path": "media/1.png",
+    "endpoint_id": "google/nano-banana-3",
+    "input": {
+      "aspect_ratio": "16:9",
+      "resolution": "2K",
+      "output_format": "png",
+      "num_images": 1,
+      "prompt": "A striking photoreal advertising photograph of a single high-end minimalist front loading washing machine. Tight landscape medium closeup on its upper front at eye level viewed from a slight left three-quarter angle about 17 degrees, seeing a narrow sliver of the left side and the top. The white satin enameled machine fills 86 percent of frame width, both front corners entirely visible with margins, bottom cropped through the large circular door. The hero is ONE pristine blank dark charcoal grey smoked-glass flat INSET rectangular control panel across almost the entire width of the top front. This blank glass rectangular strip is exactly 4.8 times as wide as it is tall with small 8mm corner radii, taking up nearly a third of the picture height. Set into the white body with a precise white margin on every side, straight crisp four edges and all four corners in view. DARK GLASS IS COMPLETELY EMPTY from edge to edge, all switches and printing will be added later. No buttons, no knobs, no lights, no type, no symbols, no numbers, no logos, no outlet or cutouts, no extra drawer. Gentle diagonal broad softbox reflection and subtle reflected vertical gradient in that uninterrupted empty charcoal glass. Below is the upper arc of a monumental round black glass porthole with satin stainless trim and cream fabric visible inside the drum. Beautiful quiet contemporary European laundry room with chalk limestone wall, light oak slats, warm indirect sunlight through blinds creating soft diagonal shadows, soft blurred green plant in the background at far right. Nothing touches the appliance. Elegant premium industrial design, sophisticated warm and cool contrast, clean expensive whites, deep shadows, excellent micro contrast on the entire rectangular panel, shot with a real product photography camera 60mm lens. Edge-to-edge 16:9 image, no people, no text anywhere."
+    }
+  },
+  {
+    "path": "media/11.mp4",
+    "endpoint_id": "meta/muse-video-2/image-to-video",
+    "input": {
+      "duration": 5,
+      "resolution": "720p",
+      "prompt": "One uninterrupted cinematic luxury home appliance TVC. Camera makes a smooth deliberate physical lateral orbit from this slight left angle to a straight-on hero view of the appliance with a subtle push in. Upper front stays steady, whole empty dark rectangle kept in view at all times with margin at both ends, constant rigid geometry including four corners. Beautiful specular light glides across blank glass. Cream laundry tumbles slowly behind circular glass. The upper charcoal glass remains COMPLETELY EMPTY unbroken smooth rectangle throughout. No letters, no controls, no buttons, no logos no new parts, no hands. Crisp product details at fixed focus. Quiet low sound of spinning laundry only, no voice or music."
+    },
+    "inputFrame": "media/1.png"
+  },
+  {
+    "path": "media/2.png",
+    "endpoint_id": "google/nano-banana-3/edit",
+    "input": {
+      "aspect_ratio": "16:9",
+      "resolution": "2K",
+      "output_format": "png",
+      "num_images": 1,
+      "prompt": "Another photograph from this same campaign. Physically place the camera at the opposite side, now seeing the RIGHT SIDE WALL of this washer in right 3/4 view, about 30 degrees to the right, looking slightly DOWN at the white top of the washer. The right vertical corner closest to us is larger while the entire washing machine recedes to the left. The wall of limestone appears on far left. Maintain identity of the washer, the exact same warm luxury laundry room, warm sunlight and the same dimensions of the ENORMOUS BLANK inset smoked glass rectangle all the way across the upper face. Very tight composition on the top part of the machine filling the frame with all four corners of the dark plate fully visible with white margins in the shot, and only the top arc of the circular porthole at the bottom. Keep dark glass completely blank dark smooth charcoal, gentle softbox reflection. Clean seamless empty front, no letters or marks or controls anywhere. High resolution commercial product photography with no distortion."
+    },
+    "reference": "media/1.png"
+  },
+  {
+    "path": "media/12.mp4",
+    "endpoint_id": "meta/muse-video-2/image-to-video",
+    "input": {
+      "duration": 5,
+      "resolution": "720p",
+      "prompt": "One continuous shot. Premium washing machine TV commercial. Stay close up, slowly dolly horizontally to the left as if on a tabletop slider towards an eye-level view, skimming the elegant blank glass control panel. Let a velvety window reflection softly move across its face. Hold this tight scale and keep the entire dark glass rectangle in frame with white margins, no zooming out. The rigid long flat strip of smoked glass always remains DARK and COMPLETELY BLANK and smooth across its full width from side to side, four corners visible, never any switches, symbols, writing, lights, hands, logos or knobs. Constant sharp focus. Cream fabrics slowly spin inside the circular porthole. Warm ambient light with crisp white highlight on bevel. Quiet spinning laundry sound only. No voice or music."
+    },
+    "inputFrame": "media/2.png"
+  }
+]

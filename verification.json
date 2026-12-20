@@ -1,0 +1,221 @@
+{
+  "sourceEdgeResidualPx": {
+    "11": {
+      "median": 0.08078852442082685,
+      "p95": 0.40875565942879516,
+      "p99": 1.2564371451250287
+    },
+    "12": {
+      "median": 0.10592607313610158,
+      "p95": 0.8159457071984227,
+      "p99": 1.3813829950630718
+    }
+  },
+  "decodedFramesPerLocale": 240,
+  "registeredPatchNCC": {
+    "en": {
+      "Power label": {
+        "minimum": 0.9105,
+        "median": 0.9961,
+        "worstFrame": 69
+      },
+      "Start label": {
+        "minimum": 0.8546,
+        "median": 0.9961,
+        "worstFrame": 184
+      },
+      "left 1": {
+        "minimum": 0.9288,
+        "median": 0.9949,
+        "worstFrame": 44
+      },
+      "right 1": {
+        "minimum": 0.9292,
+        "median": 0.9933,
+        "worstFrame": 179
+      },
+      "left 2": {
+        "minimum": 0.962,
+        "median": 0.9957,
+        "worstFrame": 44
+      },
+      "right 2": {
+        "minimum": 0.9015,
+        "median": 0.9946,
+        "worstFrame": 178
+      },
+      "left 3": {
+        "minimum": 0.9481,
+        "median": 0.9943,
+        "worstFrame": 41
+      },
+      "right 3": {
+        "minimum": 0.9224,
+        "median": 0.9943,
+        "worstFrame": 176
+      },
+      "left 4": {
+        "minimum": 0.9618,
+        "median": 0.9947,
+        "worstFrame": 40
+      },
+      "right 4": {
+        "minimum": 0.9307,
+        "median": 0.9953,
+        "worstFrame": 149
+      },
+      "key label 1": {
+        "minimum": 0.868,
+        "median": 0.997,
+        "worstFrame": 188
+      },
+      "key icon 1": {
+        "minimum": 0.9812,
+        "median": 0.9955,
+        "worstFrame": 233
+      },
+      "key label 2": {
+        "minimum": 0.8667,
+        "median": 0.997,
+        "worstFrame": 194
+      },
+      "key icon 2": {
+        "minimum": 0.9876,
+        "median": 0.9962,
+        "worstFrame": 238
+      },
+      "key label 3": {
+        "minimum": 0.8999,
+        "median": 0.9963,
+        "worstFrame": 200
+      },
+      "key icon 3": {
+        "minimum": 0.9871,
+        "median": 0.9953,
+        "worstFrame": 238
+      },
+      "LED display": {
+        "minimum": 0.9884,
+        "median": 0.9969,
+        "worstFrame": 194
+      },
+      "Power symbol": {
+        "minimum": 0.9783,
+        "median": 0.9882,
+        "worstFrame": 2
+      },
+      "Play and pause": {
+        "minimum": 0.961,
+        "median": 0.9874,
+        "worstFrame": 178
+      },
+      "Dial index": {
+        "minimum": 0.9576,
+        "median": 0.9825,
+        "worstFrame": 239
+      }
+    },
+    "tr": {
+      "Power label": {
+        "minimum": 0.9408,
+        "median": 0.9968,
+        "worstFrame": 69
+      },
+      "Start label": {
+        "minimum": 0.8761,
+        "median": 0.9961,
+        "worstFrame": 184
+      },
+      "left 1": {
+        "minimum": 0.9456,
+        "median": 0.9953,
+        "worstFrame": 44
+      },
+      "right 1": {
+        "minimum": 0.9134,
+        "median": 0.9935,
+        "worstFrame": 180
+      },
+      "left 2": {
+        "minimum": 0.9628,
+        "median": 0.9957,
+        "worstFrame": 43
+      },
+      "right 2": {
+        "minimum": 0.8977,
+        "median": 0.9937,
+        "worstFrame": 178
+      },
+      "left 3": {
+        "minimum": 0.9508,
+        "median": 0.9943,
+        "worstFrame": 41
+      },
+      "right 3": {
+        "minimum": 0.9487,
+        "median": 0.9943,
+        "worstFrame": 174
+      },
+      "left 4": {
+        "minimum": 0.9532,
+        "median": 0.9941,
+        "worstFrame": 85
+      },
+      "right 4": {
+        "minimum": 0.9462,
+        "median": 0.9951,
+        "worstFrame": 149
+      },
+      "key label 1": {
+        "minimum": 0.9022,
+        "median": 0.9973,
+        "worstFrame": 188
+      },
+      "key icon 1": {
+        "minimum": 0.9807,
+        "median": 0.9955,
+        "worstFrame": 236
+      },
+      "key label 2": {
+        "minimum": 0.8721,
+        "median": 0.9972,
+        "worstFrame": 194
+      },
+      "key icon 2": {
+        "minimum": 0.9876,
+        "median": 0.9961,
+        "worstFrame": 238
+      },
+      "key label 3": {
+        "minimum": 0.925,
+        "median": 0.9964,
+        "worstFrame": 200
+      },
+      "key icon 3": {
+        "minimum": 0.9873,
+        "median": 0.9954,
+        "worstFrame": 238
+      },
+      "LED display": {
+        "minimum": 0.9883,
+        "median": 0.9969,
+        "worstFrame": 194
+      },
+      "Power symbol": {
+        "minimum": 0.9783,
+        "median": 0.9882,
+        "worstFrame": 5
+      },
+      "Play and pause": {
+        "minimum": 0.9614,
+        "median": 0.9874,
+        "worstFrame": 172
+      },
+      "Dial index": {
+        "minimum": 0.9602,
+        "median": 0.9827,
+        "worstFrame": 236
+      }
+    }
+  }
+}

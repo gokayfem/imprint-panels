@@ -1,0 +1,9 @@
+{
+  "panel.json": "2b8862f6e1ea6ea473c808fa87640fd00100a1eb88151af476cb5970bbee85fd",
+  "tr.json": "1a042aa33038f5b33d55ddb83b277801e7c302a7843482c7c7d1cb2fe72b9d94",
+  "assets/print.png": "66cceb0a5ba8fa7e579c6dbc499725a567259027926d8e85659f2d03ca1fbfc3",
+  "assets/print-tr.png": "ef3b3acd001b1baa9ee53535416ebed5ced330a8b3fb76c80c889ba0e8c110e4",
+  "src/panel.glsl": "7c22fdf13970789f4e19923900620499b887d9246bbcb96798ea595714464404",
+  "src/art.py": "edcfef55b19653ee38db8ad18a3a83294b56f8e9934aaa765e42796604b218f2",
+  "src/outline.py": "d0c241ddfb8cb181aeee85683c635cf7f547eb09908578369ee6e2759a0eff1e"
+}

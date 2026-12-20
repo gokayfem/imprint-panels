@@ -1,0 +1,87 @@
+{
+  "size": [
+    1000,
+    190
+  ],
+  "dial": [
+    332,
+    95,
+    61,
+    30
+  ],
+  "programs": [
+    [
+      "Cotton",
+      "Eco 40–60",
+      "Mixed",
+      "Quick 15′"
+    ],
+    [
+      "Delicates",
+      "Wool",
+      "Rinse",
+      "Spin"
+    ]
+  ],
+  "active": [
+    0,
+    0
+  ],
+  "power": [
+    67,
+    88,
+    28,
+    6
+  ],
+  "start": [
+    928,
+    88,
+    36,
+    8
+  ],
+  "buttonLabels": [
+    "Power",
+    "Start/Pause"
+  ],
+  "keys": [
+    [
+      593,
+      126
+    ],
+    [
+      690,
+      126
+    ],
+    [
+      800,
+      126
+    ]
+  ],
+  "keySize": [
+    66,
+    29,
+    5
+  ],
+  "keyLabels": [
+    "Temp.",
+    "Spin",
+    "Delay"
+  ],
+  "display": [
+    548,
+    29,
+    307,
+    61
+  ],
+  "values": [
+    "40",
+    "1200",
+    "1:28"
+  ],
+  "units": [
+    "°C",
+    "rpm",
+    ""
+  ],
+  "divider": 118
+}

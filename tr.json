@@ -1,0 +1,25 @@
+{
+  "programs": [
+    [
+      "Pamuklu",
+      "Eko 40–60",
+      "Karışık",
+      "Hızlı 15′"
+    ],
+    [
+      "Hassas",
+      "Yünlü",
+      "Durulama",
+      "Sıkma"
+    ]
+  ],
+  "keyLabels": [
+    "Sıcaklık",
+    "Devir",
+    "Erteleme"
+  ],
+  "buttonLabels": [
+    "Aç/Kapat",
+    "Başlat/Beklet"
+  ]
+}
