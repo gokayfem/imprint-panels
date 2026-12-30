@@ -59,3 +59,25 @@ The tests cover both languages, tracking, file revisions and tilt. The last comm
 The outline rasterizer builds on [Imprint GLSL](https://github.com/gokayfem/imprint-glsl). The example uses Nano Banana 3 anchor images and Muse Video 2 source clips. See [generation.json](generation.json) for the prompts and settings.
 
 The code, shaders and documentation are available under the [MIT License](LICENSE). The AI-generated example media and rendered artwork are included for demonstration. No font files are bundled.
+
+## Citation
+
+If you use this repository in your work, please cite it using the BibTeX below or the [citation metadata](CITATION.cff). Please also cite any third-party work you use.
+
+Repository maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026imprintpanels,
+  author       = {Gökay Aydoğan},
+  title        = {{Imprint Panels}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/imprint-panels}},
+  note         = {GitHub repository, fal.ai},
+  url          = {https://github.com/gokayfem/imprint-panels}
+}
+```
+
+</details>
