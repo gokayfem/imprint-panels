@@ -32,6 +32,26 @@ Open `output/preview-12-030-en.png`. On a headless Linux machine with EGL and Me
 
 Each command replaces its own output. Run `python src/film.py` without arguments for the two market versions and the breakdown.
 
+## Track a flat screen in your own footage
+
+Pick four pixel centers on the **glass edge** in the first frame. Start at top left and go clockwise. The origin is the top left of the decoded image. Replace the example coordinates with your own.
+
+```sh
+python src/track.py --video camera.mp4 --corners 100 210 610 208 615 480 102 486 \
+  --out camera.json --polarity dark --initial 8 --follow 8 --refine 3
+python src/screen.py camera.mp4 camera.json display.png frame.png --frame 0 --gain 0.7
+```
+
+Use `bright` if the glass is lighter than the bezel. The initial search covers the first two frames. Later frames use the follow radius around the motion prediction. Refinement runs on every frame. Keep the search narrow enough to miss the outer housing. Increase it if the edge moves outside the window. Tracking requires four visible, straight, high-contrast edges. Inspect frames even when the held-out error is small, since a nearby edge can also fit well.
+
+The JSON stores the decoded width and height, one clockwise quad per frame and held-out edge errors in pixels. The bundled `python src/track.py 11 12` command still regenerates the original tracks. Custom output paths must be new.
+
+The [screen shader](src/screen.glsl) projects an opaque image onto blank glass, with mipmaps and additive light to preserve reflections. Black artwork leaves the surface visible. This approximation cannot erase an existing UI or follow curved surfaces. The command exports one PNG. The washer renderer and its calibrated geometry remain separate.
+
+On Linux with Mesa and EGL, set `GL_BACKEND=egl LIBGL_ALWAYS_SOFTWARE=1` before the rendering command to use software OpenGL. Tracking alone needs no graphics context.
+
+Based on [Bkitay's notes on tracking a camera display](https://github.com/gokayfem/imprint-panels/issues/1).
+
 ## Why the tilt matters
 
 Tracking a rectangle is enough to place ink on glass. A raised button also needs a surface normal and a height. When the camera drops, the exposed edge of the dial changes. Watch seconds 8–10 of the [comparison](https://v3b.fal.media/files/b/0ab725aa/9sUqHbxfHBhe5ifDTk2rJ_Panel-v2-Inclination.mp4). The original render is above the corrected one.
